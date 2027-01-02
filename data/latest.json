@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-30T21:00:00+00:00",
-  "updated_at": "2026-12-30T21:00:00+00:00",
-  "nav_date": "2026-12-30",
-  "nav": 64.9122,
+  "timestamp": "2026-12-31T21:00:00+00:00",
+  "updated_at": "2026-12-31T21:00:00+00:00",
+  "nav_date": "2026-12-31",
+  "nav": 64.7096,
   "previous_nav_close": 65.0455,
-  "nav_change_1d": -0.002049,
+  "nav_change_1d": -0.005164,
   "max52": 65.0858,
-  "drop_pct": -0.002667,
-  "drop_percent_display": -0.27,
+  "drop_pct": -0.00578,
+  "drop_percent_display": -0.58,
   "scenario_code": "SC3_SOBREVALORACION",
   "scenario": "🟠 Escenario 3 · Sobrevaloración",
   "scenario_source": "automatic",
@@ -294,7 +294,7 @@
   "flash_crash": {
     "active": false,
     "reason": "Sin flash crash",
-    "nav_change_1d": -0.0020493609163132476,
+    "nav_change_1d": -0.005164103591470681,
     "vix_jump": 0.8700003051757825,
     "wait_hours": 48,
     "entry_mode": "progresiva",
@@ -411,7 +411,7 @@
     "market_plus_20_from_low_required": true,
     "market_plus_20_from_low": false,
     "market_low_reference": 56.1337,
-    "market_rebound_from_low": 0.156386,
+    "market_rebound_from_low": 0.152776,
     "action": "Aumentar liquidez 5–10% y reducir RV progresivamente",
     "active_now": false
   },
@@ -568,10 +568,10 @@
     "rule": "No actuar si drawdown > -10% y VIX < 20"
   },
   "data_freshness": {
-    "cape_days": 87,
-    "pmi_days": 87,
-    "lei_days": 87,
-    "per_global_days": 87,
+    "cape_days": 88,
+    "pmi_days": 88,
+    "lei_days": 88,
+    "per_global_days": 88,
     "nav_days": 0,
     "vix_days": 0,
     "status": "Datos frescos"
